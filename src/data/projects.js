@@ -1,4 +1,4 @@
-import { Music, ShoppingBag, Users, ShieldAlert } from 'lucide-react';
+import { Music, ShoppingBag, Users, Stethoscope } from 'lucide-react';
 
 export const projects = [
     {
@@ -50,19 +50,19 @@ export const projects = [
         ]
     },
     {
-        id: 'debateguard',
-        title: 'DebateGuard',
-        subtitle: 'Análise Lógica',
-        description: 'Aplicação web que promove o pensamento crítico identificando falácias lógicas.',
-        icon: ShieldAlert,
-        color: 'from-red-500 to-orange-500',
-        tech: ['Next.js', 'Supabase', 'Gamification'],
-        liveLink: 'https://linkedin.com/in/rnetodev-362956238',
-        sourceLink: 'https://github.com/rneto464/intellect-prestige',
+        id: 'clinicops',
+        title: 'ClinicOps',
+        subtitle: 'Gestão Operacional para Clínicas',
+        description: 'Plataforma SaaS multi-tenant de gestão operacional para clínicas.',
+        icon: Stethoscope,
+        color: 'from-teal-500 to-cyan-500',
+        tech: ['React', 'Vite', 'Supabase', 'Tailwind CSS', 'shadcn/ui', 'React Router'],
+        liveLink: null,
+        sourceLink: 'https://github.com/rneto464/clinicops',
         features: [
-            'Identificação de falácias',
-            'Gamificação',
-            'Alta performance com Next.js'
+            'Arquitetura multi-tenant (uma base para várias clínicas)',
+            'Backend e banco de dados com Supabase',
+            'Interface com shadcn/ui e Tailwind CSS'
         ]
     }
 ];

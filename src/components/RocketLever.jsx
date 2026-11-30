@@ -19,8 +19,8 @@ export const RocketLever = () => {
                 <div className="absolute top-4 bottom-4 left-1/2 -translate-x-1/2 w-[2px] bg-black/40 rounded-full"></div>
 
                 {/* Labels */}
-                <span className={`absolute top-3 left-1/2 -translate-x-1/2 text-[10px] font-bold z-0 ${isEn ? 'text-white drop-shadow-md' : 'text-gray-600'}`}>EN</span>
-                <span className={`absolute bottom-3 left-1/2 -translate-x-1/2 text-[10px] font-bold z-0 ${!isEn ? 'text-white drop-shadow-md' : 'text-gray-600'}`}>PT</span>
+                <span className={`absolute top-3 left-1/2 -translate-x-1/2 text-xs font-bold z-0 ${isEn ? 'text-white drop-shadow-md' : 'text-gray-400'}`}>EN</span>
+                <span className={`absolute bottom-3 left-1/2 -translate-x-1/2 text-xs font-bold z-0 ${!isEn ? 'text-white drop-shadow-md' : 'text-gray-400'}`}>PT</span>
 
                 {/* Handle */}
                 <motion.div
