@@ -2,7 +2,7 @@ import React, { createContext, useContext, useState } from 'react';
 
 const LanguageContext = createContext();
 
-export const translations = {
+const translations = {
     pt: {
         nav: {
             mission: "Controle da Missão",
@@ -12,7 +12,6 @@ export const translations = {
             contact: "Contato"
         },
         hero: {
-            role: "Comandante da Missão",
             subtitle: "Engenheiro de Software em Formação | Full Stack Developer & Entusiasta de IA.",
             description: "Especialista em transformar problemas complexos em soluções digitais. Foco em arquiteturas escaláveis e inteligência artificial.",
             exploring: "Explorando arquiteturas escaláveis & Inteligência Artificial"
@@ -29,7 +28,7 @@ export const translations = {
         },
         skills: {
             title: "Sistema Interativo",
-            subtitle: "Constelações de Habilidades",
+            subtitle: "Habilidades",
             interact: "Clique para Interagir",
             categories: {
                 languages: "Linguagens",
@@ -64,10 +63,10 @@ export const translations = {
                     description: 'Plataforma SaaS projetada para escalar. Atende múltiplos estabelecimentos simultaneamente.',
                 },
                 {
-                    id: 'debateguard',
-                    title: 'DebateGuard',
-                    subtitle: 'Análise Lógica',
-                    description: 'Aplicação web que promove o pensamento crítico identificando falácias lógicas.',
+                    id: 'clinicops',
+                    title: 'ClinicOps',
+                    subtitle: 'Gestão Operacional para Clínicas',
+                    description: 'Plataforma SaaS multi-tenant de gestão operacional para clínicas.'
                 }
             ]
         },
@@ -86,7 +85,6 @@ export const translations = {
             contact: "Contact"
         },
         hero: {
-            role: "Mission Commander",
             subtitle: "Software Engineer in Training | Full Stack Developer & AI Enthusiast.",
             description: "Specializing in transforming complex problems into digital solutions. Focused on scalable architectures and Artificial Intelligence.",
             exploring: "Exploring scalable architectures & Artificial Intelligence"
@@ -103,7 +101,7 @@ export const translations = {
         },
         skills: {
             title: "Interactive System",
-            subtitle: "Skill Constellations",
+            subtitle: "Skills",
             interact: "Click to Interact",
             categories: {
                 languages: "Languages",
@@ -138,10 +136,10 @@ export const translations = {
                     description: 'SaaS platform designed to scale. Serves multiple establishments simultaneously.',
                 },
                 {
-                    id: 'debateguard',
-                    title: 'DebateGuard',
-                    subtitle: 'Logical Analysis',
-                    description: 'Web application promoting critical thinking by identifying logical fallacies.',
+                    id: 'clinicops',
+                    title: 'ClinicOps',
+                    subtitle: 'Operations Management for Clinics',
+                    description: 'Multi-tenant SaaS platform for clinic operations management.'
                 }
             ]
         },

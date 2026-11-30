@@ -15,7 +15,6 @@ export const ProjectPlanets = () => {
     const [selectedProject, setSelectedProject] = useState(null);
     const [isPaused, setIsPaused] = useState(false);
     const [manualPause, setManualPause] = useState(false);
-    const [showToast, setShowToast] = useState(false); // Feedback state
     const [rotation, setRotation] = useState(0);
     const requestRef = useRef();
 
@@ -82,7 +81,6 @@ export const ProjectPlanets = () => {
                     const angle = rotation + (index * (Math.PI * 2 / localizedProjects.length));
                     const x = Math.cos(angle) * radiusX;
                     const y = Math.sin(angle) * radiusY;
-                    const scale = (Math.sin(angle) + 1.5) / 2.5;
                     const z = Math.sin(angle);
                     const visualScale = 0.6 + (z + 1) * 0.4;
                     const zIndex = Math.floor((z + 1) * 100);
@@ -121,7 +119,7 @@ export const ProjectPlanets = () => {
                                 <project.icon className="w-12 h-12 text-white/90 drop-shadow-md" />
                             </div>
 
-                            <div className={`mt-4 text-center transition-all duration-300 ${z > 0 ? 'opacity-100' : 'opacity-0 group-hover:opacity-100 group-focus:opacity-100'} bg-space-900/80 backdrop-blur-md px-3 py-1 rounded-full border border-white/10 z-20`}>
+                            <div className={`mt-4 text-center transition-all duration-300 ${z > 0 ? 'opacity-100' : 'opacity-100 md:opacity-0 md:group-hover:opacity-100 md:group-focus:opacity-100'} bg-space-900/80 backdrop-blur-md px-3 py-1 rounded-full border border-white/10 z-20`}>
                                 <h4 className="text-xs font-serif text-white whitespace-nowrap">{project.title}</h4>
                             </div>
                         </motion.div>

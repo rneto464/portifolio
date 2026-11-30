@@ -21,15 +21,6 @@ export const Hero = () => {
                 style={{ y: y1, opacity }}
                 className="z-10 relative"
             >
-                <motion.div
-                    animate={{ rotate: [0, 5, -5, 0] }}
-                    transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
-                    className="inline-block"
-                >
-                    <h2 className="text-space-accent uppercase tracking-[0.5em] mb-6 font-sans text-sm md:text-base bg-space-800/30 backdrop-blur-sm py-2 px-6 rounded-full border border-white/5 mx-auto">
-                        {t.hero.role}
-                    </h2>
-                </motion.div>
 
                 <h1 className="text-6xl md:text-8xl lg:text-9xl font-serif text-transparent bg-clip-text bg-gradient-to-b from-white via-white to-space-accent/50 mb-8 drop-shadow-[0_0_30px_rgba(255,255,255,0.3)]">
                     RAIMUNDO NETO
